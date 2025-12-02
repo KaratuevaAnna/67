@@ -1,9 +1,4 @@
-//
-//  SceneDelegate.swift
-//  67
-//
-//  Created by Anna Karatueva on 02.12.2025.
-//
+
 
 import UIKit
 
